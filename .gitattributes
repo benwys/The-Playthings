@@ -1,0 +1,5 @@
+* text=auto
+*.png binary
+*.pgm binary
+# Whitespace and exact line endings are part of the rendered reference images.
+/tests/fixtures/** -text -diff

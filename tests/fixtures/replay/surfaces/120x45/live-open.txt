@@ -1,0 +1,45 @@
+*************xx|###@@@MM|*xxx|-xxx***********xxxxxxxxxxxxxxxxxxxxxxxxxxx*****************-|XMMW|#@@@MMMM|@@#############
+**************x|###@@MMM|*xxx*|-****************************************xxxxxxxxxxxxxxxx-|#XMMW|#@@@MMMM|@##############
+**************x|###@@MMM|*xxx*x|--xxx*********xxx*************************************--|M#XMXW|#@@@MMMM|@##############
+***************|##@@@MMM|*xxx*xx*|-************************************xxxxxxxxx*****-|#MM#XMXW|#@@MMMMM|###############
+***************|##@@@MM@|*xxx*xx**|-***************xxxxxxx**************************-|X#MMMXMXW|#@@MMMMM|###############
+***************|##@@@MM@|*xxx*xx**x|--********************************************--|XW#MMMXMXW|#@@MMMMM|###############
+***************|##@@@MM#|*xxx*xx**x**|-xxx****xxxxx********xxxxxxxxxxxxxxxxxxxxxx-|#XXW#MMMXMXW|@@@MMMMM|###############
+***************|##@@@MM#|*xxxxxx**x***x                                          X##XXWMXMXXMXW|@@@MMXXM|###############
+***************|##@@MMM#|*xxxx*x**x**xx                                          XX#XXWMX#XMMXW|@@@MMXXM|###############
+***************|##@@MMM#|*xxxx*x**xx*xx                                          XX#XXWMXMXMMXW|@@@MMXXX|###############
+***************|##@@MMM#|*xxxx*x**xx*xx                                          XX#XX#MMMXMMXW|@@MMMXXX|###############
+***************|##@@MMM#|*xxxx*x**xx*xx                                          XX#XX#MMMXMMXW|@@MMMXX#|###############
+***************|##@@MMM#|*xxxx*xx*xx*xx                                          XX#XX#MMMXMMXW|@@MMMXX#|###############
+***************|##@@MMM#|*xxxx*xx*xx*xx                                          XX#XXMXMMXMMXW|@@MMMXX#|###############
+***************|##@@MMM#|*xxxx*xx*xx*xx                                          XX#XXMXMMXMMXW|@@MMXXX#|###############
+***************|##@#MMM#|*xxxx*xx*xx*xx                                          XX#XXMXMMXMMXW|@@MMXXX#|###############
+***************|##@##MM#|*xxxx*xx*xx*xx                                          XX#XXMXMMXMXXW|@@MMXXX#|###############
+***************|##@##MM#|*xxxx*xx*xx*xx                                          XX#XXMXMMXMXXW|@@XMXXX#|###############
+***************|XX@##@@#|x*****xx*xx**x                                          X##XXMXMMXXXXX|@###MMM@|###############
+***************|XX@##@@#|xx***xxxx****x                                          XM#XWXXXXXXXXX|@###MMM@|###############
+***************|XX@##@@@|xx***xxxx*****                                          #M#XWXXXXXXXXX|@###MMM@|###############
+***************|XXX##@@@|xx***xxxx*****                                          #M#XWXXXXXXXXX|@###MM@@|###############
+***************|XXX##@@@|*x***xxxx*****                                          #M#XWXXXXXXXXX|@###MMM@|###############
+***************|XXX##@@@|*x***xxxx*****                                          #M#XWXXXXXXXXX|@###MMM@|###############
+***************|XXX###@@|*x***xxx******                                          #M#XWMXXXXXXXX|@###MMM@|###############
+***************|#XX###@@|*x***xxx******                                          #M#XWMXXXXXXXX|@@##MMM@|###############
+***************|#XX###@@|*x***xxx******                                          #M#XWMXXXXXXXX|@@##MMM@|###############
+***************|#XXX##@@|*x***xxx******                                          #M#XWMXXXXXXXX|@@##MMM@|###############
+***************|#XXX##@@|*x***xxx******                                          #M#XWMXXXXXXXX|@@##MMM@|###############
+***************|#XXX##@@|*x***xxx******                                          #M#XWMXXXXXXXX|@@###MM@|###############
+***************|#XXX@#@@|*x***xxx******                                          #M#XWMXXXXXXMX|@@###MM@|###############
+***************|#XXX@##@|*x***xxx******                                          #M#XWMXXXXXXMX|@@###MM@|###############
+***************|#XXX@@#@|*x***xxx******                                          #M#XWMXXXXXXMX|@@###MMM|###############
+***************|#XXX@@#@|*x***xxx******                                          #M#XWMXXXXXXMX|@@@##MMM|###############
+***************|##XX@@@@|*x***xxx******                                          #M#XWMXXXXXXMX|@@@##MMM|###############
+***************|##XX@@@@|*x***xxx*****x                                          XM#XWMXXMXXXMX|@@@##MMM|###############
+***************|#XXX@@@@|*x***xxx***x*x                                          XM@XXMXXMXXXMX|@@@###MM|###############
+***************|#XXX@@@@|xx***xxx***x*x                                          @#@XXMXXXXXXMM|M@@###MM|###############
+***************|#XXX@@@@|xx**xxxx***xxx                                          @@@XXMXXXXXXMM|M@@###MM|###############
+***************|#XXX@@@@|xx**xxxx****xx                                          @@M#XMXXXXXXMM|M@@###MM|###############
+***************|#XXX@@@@|x***xxxx****xx                                          @@M#MMXXXMXXXM|M@@@##MM|###############
+***************|#XXX@@@@|x***xxx*****xx                                          @@##M#WXXMXXXM|M@@@##MM|###############
+**************x|#XXX@@@@|x***xxx*****xx                                          @@##M#WXXMXXXM|M@@@##MM|@##############
+**************x|#XX@@@@@|x*****x*****xx                                          @@##M#WXWWXXXM|M@@@##MM|@##############
+*************xx|#XX@@@@@|x**x**x*****xx                                          @@##MXWXWWXXXM|M@@@##MM|@@#############

@@ -1,0 +1,13 @@
+set(files corridor.pgm closed.pgm open.pgm opening.pgm camera.csv)
+if(classic)
+    set(options --classic)
+    list(APPEND files corridor-side.pgm closed-side.pgm open-side.pgm opening-side.pgm)
+endif()
+execute_process(COMMAND "${program}" "${output}" ${options} COMMAND_ERROR_IS_FATAL ANY)
+foreach(name IN LISTS files)
+    execute_process(COMMAND "${CMAKE_COMMAND}" -E compare_files "${expected}/${name}" "${output}/${name}"
+        RESULT_VARIABLE differs)
+    if(differs)
+        message(FATAL_ERROR "${name} differs. Inspect ${output} and ${expected}.")
+    endif()
+endforeach()

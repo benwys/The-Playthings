@@ -1,0 +1,37 @@
+name: Release Linux plugin
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build g++ bzip2 libxml-libxml-perl libxml-libxslt-perl
+      - name: Build and test
+        run: tools/build-release.sh
+      - name: Publish the plugin and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "The Playthings $GITHUB_REF_NAME" \
+            --notes 'First-person ASCII exploration for **Dwarf Fortress Classic 53.17** with **DFHack 53.17-r1** on Linux x86-64.
+
+          Download `fpp.plug.so` and place it in `hack/plugins/` inside the game directory. Launch with `./dfhack`, enter Adventure Mode, then run `fpp toggle` in the DFHack console.
+
+          Use Ctrl+Shift+Arrow keys to look around. Press the arrow keys to walk. Switch back to the native map to see creatures and items.
+
+          [Installation and controls](https://github.com/benwys/The-Playthings#installation)' \
+            build-release/package/fpp.plug.so build-release/package/SHA256SUMS THIRD_PARTY_NOTICES.txt
